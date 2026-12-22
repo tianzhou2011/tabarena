@@ -1,0 +1,28 @@
+packages/tabarena/pyproject.toml
+  h_c2b75a7260ff8e 87
+packages/tabarena/src/tabarena/systems/refineicl2/GRANT.md
+  h_c2b75a7260ff8e 1-10
+packages/tabarena/src/tabarena/systems/refineicl2/LICENSE
+  h_c2b75a7260ff8e 1-21
+packages/tabarena/src/tabarena/systems/refineicl2/__init__.py
+  h_c2b75a7260ff8e 1-2
+packages/tabarena/src/tabarena/systems/refineicl2/frozen.json
+  h_c2b75a7260ff8e 1-418
+packages/tabarena/src/tabarena/systems/refineicl2/hpo.py
+  h_c2b75a7260ff8e 1-15
+packages/tabarena/src/tabarena/systems/refineicl2/info.py
+  h_c2b75a7260ff8e 1-40
+packages/tabarena/src/tabarena/systems/refineicl2/system.py
+  h_c2b75a7260ff8e 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ff2cea8558665049b19d2ab6fdec8bf1dcabb5d3",
+  "prompts": {},
+  "humans": {
+    "h_c2b75a7260ff8e": {
+      "author": "tian <tian.zt@antgroup.com>"
+    }
+  }
+}
