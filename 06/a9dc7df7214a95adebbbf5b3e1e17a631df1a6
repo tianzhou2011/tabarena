@@ -1,0 +1,14 @@
+packages/tabarena/src/tabarena/systems/refineicl2/info.py
+  h_c2b75a7260ff8e 13-20,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "06a9dc7df7214a95adebbbf5b3e1e17a631df1a6",
+  "prompts": {},
+  "humans": {
+    "h_c2b75a7260ff8e": {
+      "author": "tian <tian.zt@antgroup.com>"
+    }
+  }
+}
